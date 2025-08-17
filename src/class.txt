@@ -1,0 +1,14 @@
+agenda:
+
+to create class component
+
+class=it defines the type of component
+comp name
+extends - to access the methods and functions in the Component
+React.component
+
+
+Javascript class consists of:
+construtor
+super: used to access properties of parent class
+we can manage state in class based components
